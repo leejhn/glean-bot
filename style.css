@@ -924,27 +924,43 @@ a:hover {
    7. FOOTER
    ========================================================================== */
 footer {
-  text-align: center;
-  font-size: 13px;
+  border-top: 1px solid var(--color-divider);
+  padding: 20px 0 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
   color: var(--color-text-muted);
-  padding: 16px 0 8px;
+  font-size: 0.86rem;
 }
 
-footer p {
-  font-size: 13px;
-  color: var(--color-text-muted);
-  margin: 0;
-}
-
-footer a {
-  color: var(--color-text-secondary);
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   font-weight: 600;
-  text-decoration: none;
-  margin: 0 4px;
 }
 
-footer a:hover {
-  color: var(--color-brand-dark);
+.footer-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-link {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color 0.15s ease;
+  font-weight: 500;
+}
+
+.footer-link:hover {
+  color: var(--color-text-primary);
 }
 
 /* ==========================================================================
